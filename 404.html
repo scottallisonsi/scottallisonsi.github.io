@@ -30,12 +30,12 @@
 <div class="page">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="masthead">
-  <a class="edition" href="/">Pixels, Products, and Prose</a>
+  <a class="edition" href="/"><span class="led" aria-hidden="true"></span><span class="edition-text">Pixels, Products, and Prose</span></a>
   <div class="masthead-tools">
-    <nav aria-label="Main"><a href="/#writing">Writing</a><a href="/#projects">Projects</a><a href="/#talks">Talks</a><a href="/books/">Books</a></nav>
-    <button id="theme-toggle" type="button" hidden aria-label="Switch to dark mode">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" stroke="none"/></svg>
-      <span id="theme-label">Dark</span>
+    <nav class="keys" aria-label="Main"><a class="key" href="/#writing">Writing</a><a class="key" href="/#projects">Projects</a><a class="key" href="/#talks">Talks</a><a class="key" href="/books/">Books</a></nav>
+    <button id="theme-toggle" class="switch" type="button" role="switch" aria-checked="false" aria-label="Dark mode" hidden>
+      <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
+      <span class="switch-label" aria-hidden="true">Dark</span>
     </button>
   </div>
 </header>
@@ -59,7 +59,8 @@
       <li><a href="https://sg.linkedin.com/in/scottsi">LinkedIn <span class="arrow" aria-hidden="true">&#8599;</span></a><span>Work and teaching</span></li>
       <li><a href="https://goodreads.com/scottsi">Goodreads <span class="arrow" aria-hidden="true">&#8599;</span></a><span>What I&rsquo;m reading</span></li>
     </ul>
-    <p class="footer-meta"><span>&copy; <span id="year">2026</span> Scott Allison Si</span><a href="/colophon/">Colophon</a><a href="#main">Back to top <span aria-hidden="true">&#8593;</span></a></p>
+    <p class="spec engraved"><span class="screw" aria-hidden="true"></span><span class="spec-name">Scott Allison Si</span><span>Designed and built in Singapore</span><span class="screw" aria-hidden="true"></span></p>
+    <p class="footer-meta"><span>&copy; <span id="year">2026</span> Scott Allison Si</span><button id="sound-toggle" class="switch" type="button" role="switch" aria-checked="true" aria-label="Sound" hidden><span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span><span aria-hidden="true">Sound</span></button><a href="/colophon/">Colophon</a><a href="#main">Back to top <span aria-hidden="true">&#8593;</span></a></p>
   </div>
 </footer>
 </div>

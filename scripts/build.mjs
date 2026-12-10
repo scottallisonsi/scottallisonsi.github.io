@@ -51,7 +51,7 @@ const projectsHTML = site.projects.length ? `<ul class="projects">${site.project
 }).join('\n')}</ul>` : '<p class="empty-note">New projects are on the bench.</p>';
 
 /* ---------- Talks ---------- */
-const talksHTML = site.talks.map((talk) => `<li><a class="talk" href="${link(talk.url)}"><span class="talk-title">${escape(talk.title)}</span>${talk.description ? `<span class="talk-description">${escape(talk.description)}</span>` : ''}<span class="talk-cta">Watch ${arrow}</span></a></li>`).join('\n');
+const talksHTML = site.talks.map((talk) => `<li><a class="talk" href="${link(talk.url)}"><span class="talk-title">${escape(talk.title)}</span>${talk.description ? `<span class="talk-description">${escape(talk.description)}</span>` : ''}<span class="talk-cta"><span class="cta-text">Watch</span><span class="play" aria-hidden="true"></span></span></a></li>`).join('\n');
 
 /* ---------- Reading ---------- */
 const library = JSON.parse(await readFile(new URL('content/books.json', root), 'utf8'));
@@ -83,7 +83,7 @@ await write('index.html', await render('index.html', {
   TITLE: `${escape(site.name)} · ${escape(site.tagline)}`,
   DESCRIPTION: `${escape(site.bio)} Essays, projects, talks, and a reading shelf.`,
   URL: SITE_URL,
-  BIO_URL: link(site.bioUrl), LOCATION: escape(site.location), TIME_ZONE: escape(site.timeZone),
+  BIO_URL: link(site.bioUrl), LOCATION: escape(site.location), LOCATION_CAPS: escape(site.location.toUpperCase()), TIME_ZONE: escape(site.timeZone),
   INTRO: inline(site.intro),
   WRITING_SPAN: `selected from ${years.at(-1)} to ${years[0]}`,
   FEATURED: featuredHTML, WRITING: writingHTML, PROJECTS: projectsHTML, TALKS: talksHTML,
