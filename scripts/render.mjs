@@ -37,7 +37,7 @@ export const site = JSON.parse(await readFile(new URL('content/site.json', root)
 const defaults = {
   ROOT: '', YEAR: new Date().getFullYear(), EXTRA_HEAD: '', BODY_CLASS: '',
   CURRENT_WRITING: '', CURRENT_PROJECTS: '', CURRENT_TALKS: '', CURRENT_BOOKS: '',
-  NAME: escape(site.name), TAGLINE: escape(site.tagline),
+  NAME: escape(site.name), LOCATION: escape(site.location), TAGLINE: escape(site.tagline),
   MEDIUM_URL: link(site.writingUrl), LINKEDIN_URL: link(site.linkedinUrl), GOODREADS_URL: link(site.goodreadsUrl),
   OG_IMAGE: `${SITE_URL}assets/og/home.png`, OG_ALT: `${escape(site.name)}: ${escape(site.tagline)}`,
 };
